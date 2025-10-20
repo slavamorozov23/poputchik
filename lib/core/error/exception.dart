@@ -1,0 +1,1 @@
+class NotFoundServerException implements Exception {}

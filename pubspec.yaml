@@ -1,0 +1,29 @@
+name: poputchik
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  auto_route: ^10.1.0+1
+  card_loading: ^0.3.2
+  dartz: ^0.10.1
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  get_it: ^8.0.3
+  web_socket_channel: ^3.0.3
+  yandex_mapkit: ^4.1.0
+
+dev_dependencies:
+  auto_route_generator: ^10.1.0
+  build_runner: ^2.4.15
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
